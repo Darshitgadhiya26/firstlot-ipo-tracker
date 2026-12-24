@@ -1,0 +1,1040 @@
+{
+ "mode": "saved",
+ "at": "2026-12-24T14:31:00+05:30",
+ "sources": [
+  {
+   "name": "Alphave",
+   "url": "https://www.alphave.in/ipo"
+  },
+  {
+   "name": "Investorgain",
+   "url": "https://www.investorgain.com/report/ipo-subscription-live/333/all/"
+  },
+  {
+   "name": "IPO Gyani",
+   "url": "https://ipogyani.com/ipo-gmp-today"
+  },
+  {
+   "name": "IPO Market",
+   "url": "https://www.ipomarket.in/listing-today"
+  },
+  {
+   "name": "Business Today",
+   "url": "https://www.businesstoday.in/markets/trending-stocks/story/ujin-pharma-appl-containers-make-positive-market-debut-hotel-polo-towers-lists-at-10-discount-575440-2026-12-24"
+  },
+  {
+   "name": "India TV",
+   "url": "https://www.indiatvnews.com/business/markets/carlsberg-india-shares-make-strong-debut-on-bourses-list-at-20-premium-over-issue-price-2026-12-24-1062700"
+  }
+ ],
+ "ipos": [
+  {
+   "board": "Mainboard",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "allotment": "2026-12-28",
+   "listing": "2026-12-30",
+   "min": 134,
+   "max": 142,
+   "lot": 105,
+   "sizeCr": 400,
+   "gmp": 15,
+   "gmpPct": 10.6,
+   "subs": {
+    "bnii": 68.03,
+    "nii": 58.31,
+    "qib": 7.27,
+    "retail": 10.6,
+    "snii": 38.87,
+    "total": 19.87
+   },
+   "slug": "supreet-chemicals-ipo",
+   "name": "Supreet Chemicals",
+   "sector": "Chemicals",
+   "gmpAt": "2026-12-24T14:15:00+05:30",
+   "gmpLow": 12,
+   "gmpHigh": 15,
+   "offered": {
+    "retail": 9859155,
+    "qib": 5633804,
+    "nii": 4225352
+   },
+   "credit": "2026-12-29",
+   "registrar": {
+    "name": "MUFG Intime India",
+    "url": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+   },
+   "exchange": "BSE, NSE",
+   "saleType": "Fresh issue ₹400 Cr",
+   "pe": 13.87,
+   "about": "Makes specialty chemical intermediates used by textile, pharma and agrochemical companies.",
+   "financials": {
+    "headers": [
+     "FY24",
+     "FY25",
+     "FY26"
+    ],
+    "unit": "₹ crore",
+    "rows": [
+     {
+      "metric": "Total income",
+      "data": [
+       "243.27",
+       "369.15",
+       "416.30"
+      ]
+     },
+     {
+      "metric": "Profit after tax",
+      "data": [
+       "25.59",
+       "51.92",
+       "58.22"
+      ]
+     }
+    ]
+   },
+   "history": [
+    {
+     "d": "2026-12-17",
+     "v": 6.5
+    },
+    {
+     "d": "2026-12-21",
+     "v": 15
+    },
+    {
+     "d": "2026-12-23",
+     "v": 15
+    },
+    {
+     "d": "2026-12-24",
+     "v": 15
+    }
+   ],
+   "subsAt": "2026-12-24T14:30:00+05:30",
+   "anchor": true
+  },
+  {
+   "board": "Mainboard",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "allotment": "2026-12-28",
+   "listing": "2026-12-30",
+   "min": 129,
+   "max": 136,
+   "lot": 110,
+   "sizeCr": 134.64,
+   "gmp": 10,
+   "gmpPct": 7.4,
+   "subs": {
+    "bnii": 3.3,
+    "nii": 4.64,
+    "qib": 1.01,
+    "retail": 4.55,
+    "snii": 7.31,
+    "total": 3.55
+   },
+   "slug": "krishna-buildspace-ipo",
+   "name": "Krishna Buildspace",
+   "sector": "Construction",
+   "gmpAt": "2026-12-24T14:15:00+05:30",
+   "gmpLow": 3.5,
+   "gmpHigh": 10,
+   "offered": {
+    "retail": 3465000,
+    "qib": 1980000,
+    "nii": 1485000
+   },
+   "credit": "2026-12-29",
+   "registrar": {
+    "name": "MUFG Intime India",
+    "url": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+   },
+   "exchange": "BSE, NSE",
+   "saleType": "Fresh issue ₹122.4 Cr, offer for sale ₹12.24 Cr",
+   "about": "Designs and builds residential, commercial, industrial and healthcare projects.",
+   "financials": {
+    "headers": [
+     "FY24",
+     "FY25",
+     "FY26"
+    ],
+    "unit": "₹ crore",
+    "rows": [
+     {
+      "metric": "Total income",
+      "data": [
+       "172.76",
+       "184.53",
+       "256.90"
+      ]
+     },
+     {
+      "metric": "Profit after tax",
+      "data": [
+       "11.30",
+       "15.10",
+       "25.08"
+      ]
+     }
+    ]
+   },
+   "subsAt": "2026-12-24T14:30:00+05:30",
+   "anchor": true,
+   "history": [
+    {
+     "d": "2026-12-24",
+     "v": 10
+    }
+   ]
+  },
+  {
+   "board": "Mainboard",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "allotment": "2026-12-28",
+   "listing": "2026-12-30",
+   "min": 93,
+   "max": 98,
+   "lot": 153,
+   "sizeCr": 3409.29,
+   "gmp": 1,
+   "gmpPct": 1,
+   "subs": {
+    "bnii": 0.77,
+    "nii": 0.96,
+    "qib": 1.39,
+    "retail": 2.1,
+    "snii": 1.33,
+    "total": 1.4
+   },
+   "slug": "sagar-defence-engineering-ipo",
+   "name": "Sagar Defence Engineering",
+   "sector": "Aerospace and defence",
+   "gmpAt": "2026-12-24T14:15:00+05:30",
+   "gmpLow": 0.5,
+   "gmpHigh": 1,
+   "credit": "2026-12-29",
+   "registrar": {
+    "name": "MUFG Intime India",
+    "url": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+   },
+   "exchange": "BSE, NSE",
+   "saleType": "Fresh issue ₹1,199.79 Cr, offer for sale ₹2,209.5 Cr",
+   "pe": 106.52,
+   "about": "Builds unmanned boats, underwater and aerial vehicles and ground robots for defence and commercial use.",
+   "financials": {
+    "headers": [
+     "FY24",
+     "FY25",
+     "FY26"
+    ],
+    "unit": "₹ crore",
+    "rows": [
+     {
+      "metric": "Total income",
+      "data": [
+       "40.09",
+       "119.01",
+       "264.95"
+      ]
+     },
+     {
+      "metric": "Profit after tax",
+      "data": [
+       "-6.26",
+       "30.86",
+       "87.90"
+      ]
+     }
+    ]
+   },
+   "history": [
+    {
+     "d": "2026-12-16",
+     "v": 27
+    },
+    {
+     "d": "2026-12-22",
+     "v": 0.5
+    },
+    {
+     "d": "2026-12-23",
+     "v": 1
+    },
+    {
+     "d": "2026-12-24",
+     "v": 1
+    }
+   ],
+   "subsAt": "2026-12-24T14:31:00+05:30",
+   "anchor": true
+  },
+  {
+   "board": "Mainboard",
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "allotment": "2026-12-31",
+   "listing": "2027-01-04",
+   "min": 252,
+   "max": 265,
+   "lot": 56,
+   "sizeCr": 429.07,
+   "gmp": 18,
+   "gmpPct": 6.8,
+   "subs": {},
+   "slug": "transline-technologies-ipo",
+   "name": "Transline Technologies",
+   "sector": "Security and IT systems",
+   "gmpAt": "2026-12-24T14:15:00+05:30",
+   "registrar": {
+    "name": "Bigshare Services",
+    "url": "https://ipo.bigshareonline.com/ipo_status.html"
+   },
+   "exchange": "BSE, NSE",
+   "saleType": "Offer for sale ₹429.07 Cr, no fresh issue",
+   "about": "Supplies surveillance, biometric, IT infrastructure and software systems.",
+   "financials": {
+    "headers": [
+     "FY24",
+     "FY25",
+     "FY26"
+    ],
+    "unit": "₹ crore",
+    "rows": [
+     {
+      "metric": "Total income",
+      "data": [
+       "226.34",
+       "371.91",
+       "489.80"
+      ]
+     },
+     {
+      "metric": "Profit after tax",
+      "data": [
+       "35.47",
+       "48.33",
+       "70.28"
+      ]
+     }
+    ]
+   },
+   "history": [
+    {
+     "d": "2026-12-16",
+     "v": 7
+    },
+    {
+     "d": "2026-12-21",
+     "v": 18
+    },
+    {
+     "d": "2026-12-23",
+     "v": 18
+    },
+    {
+     "d": "2026-12-24",
+     "v": 18
+    }
+   ]
+  },
+  {
+   "board": "Mainboard",
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "allotment": "2026-12-31",
+   "listing": "2027-01-04",
+   "min": 100,
+   "max": 106,
+   "lot": 141,
+   "sizeCr": 435,
+   "gmp": 0,
+   "gmpPct": 0,
+   "subs": {},
+   "slug": "oswal-cables-ipo",
+   "name": "Oswal Cables",
+   "sector": "Cables",
+   "gmpAt": "2026-12-23T21:20:00+05:30"
+  },
+  {
+   "board": "Mainboard",
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "allotment": "2026-12-31",
+   "listing": "2027-01-04",
+   "min": 52,
+   "max": 57,
+   "lot": 260,
+   "sizeCr": 150.43,
+   "gmp": 0,
+   "gmpPct": 0,
+   "subs": {},
+   "slug": "shriram-food-industry-ipo",
+   "name": "Shriram Food Industry",
+   "sector": "Food",
+   "gmpAt": "2026-12-23T21:20:00+05:30"
+  },
+  {
+   "board": "Mainboard",
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "allotment": "2026-12-23",
+   "listing": "2026-12-28",
+   "min": 512,
+   "max": 539,
+   "lot": 27,
+   "sizeCr": 1100,
+   "gmp": 271,
+   "gmpPct": 50.3,
+   "subs": {
+    "bnii": 133.99,
+    "nii": 127.41,
+    "qib": 238.53,
+    "retail": 26.53,
+    "snii": 114.26,
+    "total": 108.72
+   },
+   "slug": "anjali-labtech-ipo",
+   "name": "Anjali Labtech",
+   "sector": null,
+   "gmpAt": "2026-12-22T21:20:00+05:30",
+   "anchor": true,
+   "pe": 40.25,
+   "subsAt": "2026-12-22T17:47:00+05:30"
+  },
+  {
+   "slug": "carlsberg-india-ipo",
+   "name": "Carlsberg India",
+   "board": "Mainboard",
+   "sector": "Beverages",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "allotment": "2026-12-22",
+   "listing": "2026-12-24",
+   "min": 404,
+   "max": 425,
+   "lot": 35,
+   "sizeCr": 3672.8,
+   "gmp": 98,
+   "gmpPct": 23.1,
+   "gmpAt": "2026-12-22T19:06:00+05:30",
+   "subs": {
+    "total": 64.75,
+    "qib": 178,
+    "nii": 46.57,
+    "snii": 32.29,
+    "bnii": 53.71,
+    "retail": 7.84
+   },
+   "registrar": {
+    "name": "MUFG Intime India",
+    "url": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+   },
+   "listingPrice": 509,
+   "listingGain": 19.8,
+   "anchor": true,
+   "pe": 45.8
+  },
+  {
+   "slug": "ujin-pharma-ipo",
+   "name": "Ujin Pharma",
+   "board": "Mainboard",
+   "sector": "Pharma",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "allotment": "2026-12-22",
+   "listing": "2026-12-24",
+   "min": 145,
+   "max": 153,
+   "lot": 90,
+   "sizeCr": 293.02,
+   "gmp": 7,
+   "gmpPct": 4.6,
+   "gmpAt": "2026-12-22T19:06:00+05:30",
+   "subs": {
+    "total": 9.69,
+    "qib": 14.38,
+    "nii": 16.35,
+    "snii": 15.22,
+    "bnii": 16.92,
+    "retail": 4.15
+   },
+   "listingPrice": 166,
+   "listingGain": 8.5,
+   "anchor": true,
+   "pe": 21.92
+  },
+  {
+   "slug": "appl-containers-ipo",
+   "name": "APPL Containers",
+   "board": "Mainboard",
+   "sector": null,
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "allotment": "2026-12-22",
+   "listing": "2026-12-24",
+   "min": 774,
+   "max": 819,
+   "lot": 18,
+   "sizeCr": 306.72,
+   "gmp": 25,
+   "gmpPct": 3.1,
+   "gmpAt": "2026-12-22T19:06:00+05:30",
+   "subs": {
+    "total": 8.55,
+    "qib": 12.43,
+    "nii": 11.86,
+    "snii": 11.23,
+    "bnii": 12.17,
+    "retail": 4.91
+   },
+   "listingPrice": 850,
+   "listingGain": 3.8,
+   "anchor": true,
+   "pe": 71.47
+  },
+  {
+   "slug": "hotel-polo-towers-ipo",
+   "name": "Hotel Polo Towers",
+   "board": "Mainboard",
+   "sector": "Hotels",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "allotment": "2026-12-22",
+   "listing": "2026-12-24",
+   "min": 255,
+   "max": 268,
+   "lot": 55,
+   "sizeCr": 418,
+   "gmp": 0,
+   "gmpPct": 0,
+   "gmpAt": "2026-12-22T19:06:00+05:30",
+   "subs": {
+    "total": 1.12,
+    "qib": 2.14,
+    "nii": 1.53,
+    "snii": 0.22,
+    "bnii": 2.18,
+    "retail": 0.36
+   },
+   "listingPrice": 240,
+   "listingGain": -10.4,
+   "anchor": true,
+   "pe": 71.66
+  },
+  {
+   "board": "Mainboard",
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "allotment": "2026-12-23",
+   "listing": "2026-12-31",
+   "min": 144,
+   "max": 145,
+   "lot": null,
+   "sizeCr": 755.21,
+   "gmp": 0,
+   "gmpPct": 0,
+   "subs": {
+    "nii": 0.81,
+    "qib": 1.69,
+    "total": 1.29
+   },
+   "slug": "ndr-invit-trust",
+   "name": "NDR InvIT Trust",
+   "sector": "Infrastructure trust",
+   "gmpAt": "2026-12-22T19:06:00+05:30",
+   "subsAt": "2026-12-22T17:01:00+05:30"
+  },
+  {
+   "slug": "svatantra-microfin-ipo",
+   "name": "Svatantra Microfin",
+   "board": "Mainboard",
+   "sector": "Microfinance",
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "allotment": null,
+   "listing": "2026-12-23",
+   "min": null,
+   "max": 110,
+   "lot": null,
+   "sizeCr": 2116.21,
+   "gmp": 1.5,
+   "gmpPct": 1.4,
+   "gmpAt": null,
+   "subs": {
+    "total": 2.45
+   },
+   "listingPrice": 112.1,
+   "listingGain": 1.9
+  },
+  {
+   "slug": "sillverton-industries-ipo",
+   "name": "Sillverton Industries",
+   "board": "Mainboard",
+   "sector": null,
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "allotment": null,
+   "listing": "2026-12-23",
+   "min": null,
+   "max": 72,
+   "lot": null,
+   "sizeCr": 425,
+   "gmp": 1.5,
+   "gmpPct": 2.1,
+   "gmpAt": null,
+   "subs": {
+    "total": 7.67
+   },
+   "listingPrice": 70.9,
+   "listingGain": -1.5
+  },
+  {
+   "board": "SME",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "allotment": "2026-12-28",
+   "listing": "2026-12-30",
+   "min": 84,
+   "max": 84,
+   "lot": 1600,
+   "sizeCr": 47.47,
+   "gmp": 0,
+   "gmpPct": 0,
+   "subs": {
+    "nii": 0.72,
+    "retail": 1.65,
+    "total": 1.18
+   },
+   "slug": "maharaja-polyfab-ipo",
+   "name": "Maharaja Polyfab",
+   "sector": null,
+   "gmpAt": null,
+   "exchange": "BSE SME",
+   "subsAt": "2026-12-24T14:30:00+05:30",
+   "anchor": false,
+   "pe": 11.28,
+   "registrar": {
+    "name": "Purva Sharegistry",
+    "url": null
+   }
+  },
+  {
+   "board": "SME",
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "allotment": "2026-12-31",
+   "listing": "2027-01-04",
+   "min": 77,
+   "max": 81,
+   "lot": 1600,
+   "sizeCr": 21.07,
+   "gmp": 20,
+   "gmpPct": 24.7,
+   "subs": {},
+   "slug": "conceptia-technologies-ipo",
+   "name": "Conceptia Technologies",
+   "sector": null,
+   "gmpAt": "2026-12-24T14:15:00+05:30",
+   "exchange": "NSE SME",
+   "gmpLow": 0,
+   "gmpHigh": 20,
+   "saleType": "Fresh issue ₹20.01 Cr plus market maker portion",
+   "registrar": {
+    "name": "Integrated Registry Management Services",
+    "url": null
+   },
+   "history": [
+    {
+     "d": "2026-12-24",
+     "v": 20
+    }
+   ]
+  },
+  {
+   "slug": "utazzo-services-ipo",
+   "name": "Utazzo Services",
+   "board": "SME",
+   "sector": null,
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "allotment": "2026-12-31",
+   "listing": "2027-01-04",
+   "min": 63,
+   "max": 63,
+   "lot": 2000,
+   "sizeCr": 17.49,
+   "gmp": 0,
+   "gmpPct": 0,
+   "gmpAt": null,
+   "subs": {},
+   "exchange": "BSE SME",
+   "registrar": {
+    "name": "Mas Services",
+    "url": null
+   }
+  },
+  {
+   "board": "SME",
+   "open": "2026-12-21",
+   "close": "2026-12-23",
+   "allotment": "2026-12-24",
+   "listing": "2026-12-29",
+   "min": 102,
+   "max": 108,
+   "lot": 1200,
+   "sizeCr": 64.83,
+   "gmp": 17,
+   "gmpPct": 15.7,
+   "subs": {
+    "bnii": 2.66,
+    "nii": 2.84,
+    "qib": 4.35,
+    "retail": 4.46,
+    "snii": 3.2,
+    "total": 3.89
+   },
+   "slug": "ecofuel-systems-india-ipo",
+   "name": "Ecofuel Systems India",
+   "sector": null,
+   "gmpAt": "2026-12-23T21:20:00+05:30",
+   "exchange": "NSE SME",
+   "gmpLow": 12,
+   "gmpHigh": 17,
+   "anchor": false,
+   "pe": 13.76,
+   "subsAt": "2026-12-23T17:55:00+05:30"
+  },
+  {
+   "board": "SME",
+   "open": "2026-12-21",
+   "close": "2026-12-23",
+   "allotment": "2026-12-24",
+   "listing": "2026-12-29",
+   "min": 68,
+   "max": 72,
+   "lot": 1600,
+   "sizeCr": 33.18,
+   "gmp": 0,
+   "gmpPct": 0,
+   "subs": {
+    "bnii": 5.32,
+    "nii": 3.66,
+    "qib": 2.46,
+    "retail": 0.24,
+    "snii": 0.36,
+    "total": 1.12
+   },
+   "slug": "neptune-holidays-ipo",
+   "name": "Neptune Holidays",
+   "sector": null,
+   "gmpAt": null,
+   "exchange": "BSE SME",
+   "anchor": false,
+   "pe": 93.51,
+   "registrar": {
+    "name": "Bigshare Services",
+    "url": "https://ipo.bigshareonline.com/ipo_status.html"
+   },
+   "subsAt": "2026-12-23T17:55:00+05:30"
+  },
+  {
+   "board": "SME",
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "allotment": "2026-12-23",
+   "listing": "2026-12-28",
+   "min": 71,
+   "max": 75,
+   "lot": 1600,
+   "sizeCr": 18.74,
+   "gmp": 0,
+   "gmpPct": 0,
+   "subs": {
+    "bnii": 17.31,
+    "nii": 15.65,
+    "qib": 4.93,
+    "retail": 10.62,
+    "snii": 12.33,
+    "total": 10.08
+   },
+   "slug": "apar-advertisers-ipo",
+   "name": "Apar Advertisers",
+   "sector": null,
+   "gmpAt": null,
+   "exchange": "BSE SME",
+   "anchor": true,
+   "pe": 7.46,
+   "registrar": {
+    "name": "Bigshare Services",
+    "url": "https://ipo.bigshareonline.com/ipo_status.html"
+   },
+   "subsAt": "2026-12-22T17:55:00+05:30"
+  },
+  {
+   "board": "SME",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "allotment": "2026-12-22",
+   "listing": "2026-12-24",
+   "min": 114,
+   "max": 120,
+   "lot": 1200,
+   "sizeCr": 70,
+   "gmp": 0,
+   "gmpPct": 0,
+   "subs": {
+    "bnii": 18.8,
+    "nii": 13.07,
+    "qib": 61.44,
+    "retail": 0.7,
+    "snii": 1.63,
+    "total": 4.39
+   },
+   "slug": "harit-industries-ipo",
+   "name": "Harit Industries",
+   "sector": "Textiles",
+   "gmpAt": null,
+   "exchange": "NSE SME",
+   "anchor": false,
+   "pe": 12.62,
+   "about": "Makes ready-made curtains, curtain fabrics and furniture upholstery.",
+   "saleType": "Fresh issue ₹70 Cr",
+   "registrar": {
+    "name": "Bigshare Services",
+    "url": "https://ipo.bigshareonline.com/ipo_status.html"
+   },
+   "subsAt": "2026-12-21T17:55:00+05:30"
+  },
+  {
+   "board": "SME",
+   "open": null,
+   "close": null,
+   "allotment": null,
+   "listing": "2026-12-22",
+   "min": null,
+   "max": 194,
+   "lot": null,
+   "sizeCr": null,
+   "gmp": 3,
+   "gmpPct": 1.5,
+   "subs": {
+    "bnii": 1.97,
+    "nii": 2.13,
+    "qib": 3.76,
+    "retail": 2.1,
+    "snii": 2.44,
+    "total": 2.12
+   },
+   "slug": "dasra-healthcare-ipo",
+   "name": "Dasra Healthcare",
+   "sector": null,
+   "gmpAt": null,
+   "exchange": "SME",
+   "listingPrice": 180,
+   "listingGain": -7.2,
+   "subsAt": "2026-12-17T17:55:00+05:30"
+  },
+  {
+   "board": "SME",
+   "open": null,
+   "close": null,
+   "allotment": null,
+   "listing": "2026-12-22",
+   "min": null,
+   "max": 118,
+   "lot": null,
+   "sizeCr": null,
+   "gmp": 2,
+   "gmpPct": 1.7,
+   "subs": {
+    "bnii": 40.92,
+    "nii": 33.96,
+    "qib": 24.72,
+    "retail": 15.15,
+    "snii": 20.16,
+    "total": 21.92
+   },
+   "slug": "alps-digital-devices-ipo",
+   "name": "Alps Digital Devices",
+   "sector": null,
+   "gmpAt": null,
+   "exchange": "SME",
+   "listingPrice": 118,
+   "listingGain": 0,
+   "subsAt": "2026-12-17T17:56:00+05:30"
+  },
+  {
+   "board": "SME",
+   "open": "2026-12-15",
+   "close": "2026-12-17",
+   "allotment": null,
+   "listing": "2026-12-22",
+   "min": 77,
+   "max": 77,
+   "lot": null,
+   "sizeCr": null,
+   "gmp": 4,
+   "gmpPct": 5.2,
+   "subs": {
+    "nii": 58.6,
+    "retail": 70.44,
+    "total": 64.52
+   },
+   "slug": "meta-tech-ventures-ipo",
+   "name": "Meta Tech Ventures",
+   "sector": null,
+   "gmpAt": null,
+   "exchange": "SME",
+   "listingPrice": 61.6,
+   "listingGain": -20,
+   "subsAt": "2026-12-17T17:55:00+05:30"
+  },
+  {
+   "board": "SME",
+   "open": null,
+   "close": null,
+   "allotment": null,
+   "listing": "2026-12-22",
+   "min": null,
+   "max": 100,
+   "lot": null,
+   "sizeCr": null,
+   "gmp": 0,
+   "gmpPct": 0,
+   "subs": {
+    "bnii": 2.81,
+    "nii": 1.97,
+    "qib": 1.06,
+    "retail": 0.33,
+    "snii": 0.27,
+    "total": 1.14
+   },
+   "slug": "paptech-corp-ipo",
+   "name": "Paptech Corp",
+   "sector": null,
+   "gmpAt": null,
+   "exchange": "SME",
+   "listingPrice": 100.08,
+   "listingGain": 0.1,
+   "subsAt": "2026-12-17T17:55:00+05:30"
+  },
+  {
+   "board": "SME",
+   "open": null,
+   "close": "2026-12-15",
+   "allotment": "2026-12-16",
+   "listing": "2026-12-18",
+   "min": null,
+   "max": 178,
+   "lot": null,
+   "sizeCr": null,
+   "gmp": 1,
+   "gmpPct": 0.6,
+   "subs": {
+    "bnii": 1.91,
+    "nii": 2.12,
+    "qib": 3.88,
+    "retail": 2.18,
+    "snii": 2.53,
+    "total": 2.18
+   },
+   "slug": "govindah-nutrition-ipo",
+   "name": "Govindah Nutrition",
+   "sector": null,
+   "gmpAt": null,
+   "exchange": "SME",
+   "listingPrice": 142.4,
+   "listingGain": -20,
+   "subsAt": "2026-12-15T17:55:00+05:30"
+  },
+  {
+   "slug": "atomberg-technologies-ipo",
+   "name": "Atomberg Technologies",
+   "board": "Mainboard",
+   "sector": "Home appliances",
+   "open": "2026-12-11",
+   "close": "2026-12-15",
+   "allotment": "2026-12-16",
+   "listing": "2026-12-18",
+   "min": 120,
+   "max": 127,
+   "lot": null,
+   "sizeCr": 1329.36,
+   "gmp": 49,
+   "gmpPct": 38.6,
+   "gmpAt": null,
+   "subs": {
+    "total": 75.47
+   },
+   "exchange": "BSE, NSE",
+   "listingPrice": 166,
+   "listingGain": 30.7
+  },
+  {
+   "slug": "oravel-stays-ipo",
+   "name": "Oravel Stays (OYO)",
+   "board": "Mainboard",
+   "sector": "Hotels",
+   "open": null,
+   "close": null,
+   "allotment": null,
+   "listing": "2026-12-18",
+   "min": null,
+   "max": 13,
+   "lot": null,
+   "sizeCr": 3350,
+   "gmp": 0,
+   "gmpPct": 0,
+   "gmpAt": null,
+   "subs": {},
+   "exchange": "BSE, NSE",
+   "listingPrice": 13.5,
+   "listingGain": 3.8
+  },
+  {
+   "slug": "lalbaba-engineering-ipo",
+   "name": "Lalbaba Engineering",
+   "board": "Mainboard",
+   "sector": null,
+   "open": null,
+   "close": "2026-12-14",
+   "allotment": "2026-12-15",
+   "listing": "2026-12-17",
+   "min": null,
+   "max": 422,
+   "lot": null,
+   "sizeCr": 967,
+   "gmp": 114,
+   "gmpPct": 27,
+   "gmpAt": null,
+   "subs": {},
+   "exchange": "BSE, NSE",
+   "listingPrice": 530.05,
+   "listingGain": 25.6
+  },
+  {
+   "slug": "veritas-finance-ipo",
+   "name": "Veritas Finance",
+   "board": "Mainboard",
+   "sector": null,
+   "open": null,
+   "close": null,
+   "allotment": null,
+   "listing": "2026-12-16",
+   "min": null,
+   "max": 351,
+   "lot": null,
+   "sizeCr": null,
+   "gmp": 0,
+   "gmpPct": 0,
+   "gmpAt": null,
+   "subs": {},
+   "exchange": "BSE, NSE",
+   "listingPrice": 325,
+   "listingGain": -7.4
+  }
+ ]
+}
