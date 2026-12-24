@@ -1,0 +1,37 @@
+name: Update IPO data
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [updater-setup]
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check that the source pages can be read
+        run: |
+          python3 - <<'E'
+          import re, urllib.request, urllib.error
+          UA = "FirstLotIPOTracker/1.0 (+https://github.com/Darshitgadhiya26/firstlot-ipo-tracker)"
+          def get(u):
+              try:
+                  r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA, "Accept": "text/html"}), timeout=30)
+                  return r.status, r.read().decode("utf-8", "replace")
+              except urllib.error.HTTPError as e:
+                  return e.code, e.read().decode("utf-8", "replace")[:500]
+              except Exception as e:
+                  return 0, repr(e)
+          for u in ["https://www.investorgain.com/robots.txt", "https://www.alphave.in/robots.txt"]:
+              s, t = get(u); print("#####", u, s); print(t[:1500])
+          for u in ["https://www.investorgain.com/report/ipo-subscription-live/333/all/", "https://www.alphave.in/ipo"]:
+              s, t = get(u)
+              print("#####", u, s, len(t), "tables", t.count("<table"), "rows", t.count("<tr"))
+              for w in ["Supreet", "Krishna Buildspace", "Harit Industries"]:
+                  for m in list(re.finditer(w, t))[:3]:
+                      print("---", w, m.start(), "of", t.count(w)); print(repr(t[max(0, m.start()-500):m.start()+1500]))
+          E
