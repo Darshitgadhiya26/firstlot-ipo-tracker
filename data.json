@@ -1,6 +1,6 @@
 {
  "mode": "saved",
- "at": "2026-12-24T16:31:00+05:30",
+ "at": "2026-12-24T16:57:21+05:30",
  "sources": [
   {
    "name": "Alphave",
@@ -42,16 +42,16 @@
    "gmpPct": 10.6,
    "subs": {
     "bnii": 149.9,
-    "nii": 125.06,
+    "nii": 125.44,
     "qib": 29.01,
-    "retail": 18.53,
-    "snii": 75.37,
-    "total": 44.35
+    "retail": 19.59,
+    "snii": 76.52,
+    "total": 44.96
    },
    "slug": "supreet-chemicals-ipo",
    "name": "Supreet Chemicals",
    "sector": "Chemicals",
-   "gmpAt": "2026-12-24T15:30:00+05:30",
+   "gmpAt": "2026-12-24T16:45:00+05:30",
    "gmpLow": 12,
    "gmpHigh": 15,
    "offered": {
@@ -112,7 +112,7 @@
      "v": 15
     }
    ],
-   "subsAt": "2026-12-24T16:30:00+05:30",
+   "subsAt": "2026-12-24T16:50:00+05:30",
    "anchor": true
   },
   {
@@ -129,16 +129,16 @@
    "gmpPct": 7.4,
    "subs": {
     "bnii": 7.95,
-    "nii": 9.95,
+    "nii": 10,
     "qib": 1.9,
-    "retail": 7.13,
-    "snii": 13.96,
-    "total": 6.24
+    "retail": 7.48,
+    "snii": 14.11,
+    "total": 6.43
    },
    "slug": "krishna-buildspace-ipo",
    "name": "Krishna Buildspace",
    "sector": "Construction",
-   "gmpAt": "2026-12-24T15:30:00+05:30",
+   "gmpAt": "2026-12-24T16:45:00+05:30",
    "gmpLow": 3.5,
    "gmpHigh": 10,
    "offered": {
@@ -180,7 +180,7 @@
      }
     ]
    },
-   "subsAt": "2026-12-24T16:30:00+05:30",
+   "subsAt": "2026-12-24T16:50:00+05:30",
    "anchor": true,
    "history": [
     {
@@ -203,16 +203,16 @@
    "gmpPct": 1,
    "subs": {
     "bnii": 1.42,
-    "nii": 1.8,
+    "nii": 1.81,
     "qib": 1.47,
-    "retail": 2.82,
-    "snii": 2.55,
-    "total": 1.8
+    "retail": 2.93,
+    "snii": 2.6,
+    "total": 1.83
    },
    "slug": "sagar-defence-engineering-ipo",
    "name": "Sagar Defence Engineering",
    "sector": "Aerospace and defence",
-   "gmpAt": "2026-12-24T15:30:00+05:30",
+   "gmpAt": "2026-12-24T16:45:00+05:30",
    "gmpLow": 0.5,
    "gmpHigh": 1,
    "credit": "2026-12-29",
@@ -268,7 +268,7 @@
      "v": 1
     }
    ],
-   "subsAt": "2026-12-24T16:31:00+05:30",
+   "subsAt": "2026-12-24T16:50:00+05:30",
    "anchor": true
   },
   {
@@ -287,7 +287,7 @@
    "slug": "transline-technologies-ipo",
    "name": "Transline Technologies",
    "sector": "Security and IT systems",
-   "gmpAt": "2026-12-24T15:30:00+05:30",
+   "gmpAt": "2026-12-24T16:45:00+05:30",
    "registrar": {
     "name": "Bigshare Services",
     "url": "https://ipo.bigshareonline.com/ipo_status.html"
@@ -356,7 +356,7 @@
    "slug": "oswal-cables-ipo",
    "name": "Oswal Cables",
    "sector": "Cables",
-   "gmpAt": "2026-12-23T21:20:00+05:30"
+   "gmpAt": "2026-12-24T16:45:00+05:30"
   },
   {
    "board": "Mainboard",
@@ -374,7 +374,7 @@
    "slug": "shriram-food-industry-ipo",
    "name": "Shriram Food Industry",
    "sector": "Food",
-   "gmpAt": "2026-12-23T21:20:00+05:30"
+   "gmpAt": "2026-12-24T16:45:00+05:30"
   },
   {
    "board": "Mainboard",
@@ -544,7 +544,7 @@
    "slug": "ndr-invit-trust",
    "name": "NDR InvIT Trust",
    "sector": "Infrastructure trust",
-   "gmpAt": "2026-12-22T19:06:00+05:30",
+   "gmpAt": "2026-12-22T21:20:00+05:30",
    "subsAt": "2026-12-22T17:01:00+05:30"
   },
   {
@@ -606,14 +606,14 @@
    "subs": {
     "nii": 0.79,
     "retail": 1.82,
-    "total": 1.3
+    "total": 1.31
    },
    "slug": "maharaja-polyfab-ipo",
    "name": "Maharaja Polyfab",
    "sector": null,
-   "gmpAt": null,
+   "gmpAt": "2026-12-24T16:45:00+05:30",
    "exchange": "BSE SME",
-   "subsAt": "2026-12-24T16:30:00+05:30",
+   "subsAt": "2026-12-24T16:51:00+05:30",
    "anchor": false,
    "pe": 11.28,
    "registrar": {
@@ -637,7 +637,7 @@
    "slug": "conceptia-technologies-ipo",
    "name": "Conceptia Technologies",
    "sector": null,
-   "gmpAt": "2026-12-24T15:30:00+05:30",
+   "gmpAt": "2026-12-24T16:45:00+05:30",
    "exchange": "NSE SME",
    "gmpLow": 0,
    "gmpHigh": 20,
@@ -730,7 +730,7 @@
    "slug": "neptune-holidays-ipo",
    "name": "Neptune Holidays",
    "sector": null,
-   "gmpAt": null,
+   "gmpAt": "2026-12-23T21:20:00+05:30",
    "exchange": "BSE SME",
    "anchor": false,
    "pe": 93.51,
@@ -763,7 +763,7 @@
    "slug": "apar-advertisers-ipo",
    "name": "Apar Advertisers",
    "sector": null,
-   "gmpAt": null,
+   "gmpAt": "2026-12-22T21:20:00+05:30",
    "exchange": "BSE SME",
    "anchor": true,
    "pe": 7.46,
@@ -806,7 +806,9 @@
     "name": "Bigshare Services",
     "url": "https://ipo.bigshareonline.com/ipo_status.html"
    },
-   "subsAt": "2026-12-21T17:55:00+05:30"
+   "subsAt": "2026-12-21T17:55:00+05:30",
+   "listingPrice": 114,
+   "listingGain": -5
   },
   {
    "board": "SME",
