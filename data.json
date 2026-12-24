@@ -1,6 +1,6 @@
 {
  "mode": "saved",
- "at": "2026-12-24T14:31:00+05:30",
+ "at": "2026-12-24T15:00:00+05:30",
  "sources": [
   {
    "name": "Alphave",
@@ -41,12 +41,12 @@
    "gmp": 15,
    "gmpPct": 10.6,
    "subs": {
-    "bnii": 68.03,
-    "nii": 58.31,
-    "qib": 7.27,
-    "retail": 10.6,
-    "snii": 38.87,
-    "total": 19.87
+    "bnii": 106.11,
+    "nii": 88.06,
+    "qib": 11.44,
+    "retail": 12.51,
+    "snii": 51.96,
+    "total": 28.39
    },
    "slug": "supreet-chemicals-ipo",
    "name": "Supreet Chemicals",
@@ -112,7 +112,7 @@
      "v": 15
     }
    ],
-   "subsAt": "2026-12-24T14:30:00+05:30",
+   "subsAt": "2026-12-24T15:00:00+05:30",
    "anchor": true
   },
   {
@@ -128,12 +128,12 @@
    "gmp": 10,
    "gmpPct": 7.4,
    "subs": {
-    "bnii": 3.3,
-    "nii": 4.64,
+    "bnii": 4.59,
+    "nii": 6.18,
     "qib": 1.01,
-    "retail": 4.55,
-    "snii": 7.31,
-    "total": 3.55
+    "retail": 5.15,
+    "snii": 9.36,
+    "total": 4.19
    },
    "slug": "krishna-buildspace-ipo",
    "name": "Krishna Buildspace",
@@ -180,7 +180,7 @@
      }
     ]
    },
-   "subsAt": "2026-12-24T14:30:00+05:30",
+   "subsAt": "2026-12-24T15:00:00+05:30",
    "anchor": true,
    "history": [
     {
@@ -202,12 +202,12 @@
    "gmp": 1,
    "gmpPct": 1,
    "subs": {
-    "bnii": 0.77,
-    "nii": 0.96,
-    "qib": 1.39,
-    "retail": 2.1,
-    "snii": 1.33,
-    "total": 1.4
+    "bnii": 0.99,
+    "nii": 1.23,
+    "qib": 1.4,
+    "retail": 2.29,
+    "snii": 1.71,
+    "total": 1.52
    },
    "slug": "sagar-defence-engineering-ipo",
    "name": "Sagar Defence Engineering",
@@ -268,7 +268,7 @@
      "v": 1
     }
    ],
-   "subsAt": "2026-12-24T14:31:00+05:30",
+   "subsAt": "2026-12-24T15:00:00+05:30",
    "anchor": true
   },
   {
@@ -604,16 +604,16 @@
    "gmp": 0,
    "gmpPct": 0,
    "subs": {
-    "nii": 0.72,
-    "retail": 1.65,
-    "total": 1.18
+    "nii": 0.73,
+    "retail": 1.71,
+    "total": 1.22
    },
    "slug": "maharaja-polyfab-ipo",
    "name": "Maharaja Polyfab",
    "sector": null,
    "gmpAt": null,
    "exchange": "BSE SME",
-   "subsAt": "2026-12-24T14:30:00+05:30",
+   "subsAt": "2026-12-24T15:00:00+05:30",
    "anchor": false,
    "pe": 11.28,
    "registrar": {
