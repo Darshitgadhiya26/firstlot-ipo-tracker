@@ -1,0 +1,41 @@
+name: Update IPO data
+
+on:
+  schedule:
+    # Every 20 minutes, Monday to Friday, 9:37 am to 6:17 pm India time (written in UTC).
+    - cron: "7,27,47 4-12 * * 1-5"
+  workflow_dispatch: # adds the "Run workflow" button on the Actions tab
+  push:
+    branches: [main]
+    paths: [fetch_ipos.py, .github/workflows/update-data.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Read the sources
+        id: fetch
+        continue-on-error: true # save what could be read, then report the problem below
+        run: python3 fetch_ipos.py
+
+      - name: Save data.json
+        run: |
+          if git diff --quiet -- data.json; then echo "No change."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          git commit -m "Update IPO data $(python3 -c 'import json; print(json.load(open("data.json"))["at"][:16].replace("T", " "))') IST"
+          git push || { git pull --rebase && git push; }
+
+      - name: Report a source that could not be read
+        if: steps.fetch.outcome == 'failure'
+        run: exit 1
