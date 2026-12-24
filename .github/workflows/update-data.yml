@@ -16,22 +16,11 @@ jobs:
       - name: Check that the source pages can be read
         run: |
           python3 - <<'E'
-          import re, urllib.request, urllib.error
+          import base64, gzip, urllib.request
           UA = "FirstLotIPOTracker/1.0 (+https://github.com/Darshitgadhiya26/firstlot-ipo-tracker)"
-          def get(u):
-              try:
-                  r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA, "Accept": "text/html"}), timeout=30)
-                  return r.status, r.read().decode("utf-8", "replace")
-              except urllib.error.HTTPError as e:
-                  return e.code, e.read().decode("utf-8", "replace")[:500]
-              except Exception as e:
-                  return 0, repr(e)
-          for u in ["https://www.investorgain.com/robots.txt", "https://www.alphave.in/robots.txt"]:
-              s, t = get(u); print("#####", u, s); print(t[:1500])
-          for u in ["https://www.investorgain.com/report/ipo-subscription-live/333/all/", "https://www.alphave.in/ipo"]:
-              s, t = get(u)
-              print("#####", u, s, len(t), "tables", t.count("<table"), "rows", t.count("<tr"))
-              for w in ["Supreet", "Krishna Buildspace", "Harit Industries"]:
-                  for m in list(re.finditer(w, t))[:3]:
-                      print("---", w, m.start(), "of", t.count(w)); print(repr(t[max(0, m.start()-500):m.start()+1500]))
+          for n, u in [("subs", "https://www.investorgain.com/report/ipo-subscription-live/333/all/"), ("live", "https://www.investorgain.com/report/live-ipo-gmp/331/all/"), ("alphave", "https://www.alphave.in/ipo")]:
+              b = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA, "Accept": "text/html"}), timeout=30).read()
+              s = base64.b64encode(gzip.compress(b, 9)).decode()
+              for i in range(0, len(s), 4000):
+                  print("@@" + n, s[i:i + 4000])
           E
