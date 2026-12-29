@@ -1,6 +1,6 @@
 {
  "mode": "saved",
- "at": "2026-12-29T17:48:08+05:30",
+ "at": "2026-12-29T21:20:00+05:30",
  "sources": [
   {
    "name": "Alphave",
@@ -38,8 +38,8 @@
    "max": 142,
    "lot": 105,
    "sizeCr": 400,
-   "gmp": 9.5,
-   "gmpPct": 6.7,
+   "gmp": 10.25,
+   "gmpPct": 7.2,
    "subs": {
     "bnii": 149.9,
     "nii": 125.59,
@@ -51,7 +51,7 @@
    "slug": "supreet-chemicals-ipo",
    "name": "Supreet Chemicals",
    "sector": "Chemicals",
-   "gmpAt": "2026-12-29T17:35:00+05:30",
+   "gmpAt": "2026-12-29T20:55:00+05:30",
    "offered": {
     "retail": 9859155,
     "qib": 5633804,
@@ -115,7 +115,7 @@
     },
     {
      "d": "2026-12-29",
-     "v": 9.5
+     "v": 10.25
     }
    ],
    "subsAt": "2026-12-24T17:55:00+05:30",
@@ -144,7 +144,7 @@
    "slug": "krishna-buildspace-ipo",
    "name": "Krishna Buildspace",
    "sector": "Construction",
-   "gmpAt": "2026-12-29T17:35:00+05:30",
+   "gmpAt": "2026-12-29T21:20:00+05:30",
    "offered": {
     "retail": 3465000,
     "qib": 1980000,
@@ -224,7 +224,7 @@
    "slug": "sagar-defence-engineering-ipo",
    "name": "Sagar Defence Engineering",
    "sector": "Aerospace and defence",
-   "gmpAt": "2026-12-29T16:45:00+05:30",
+   "gmpAt": "2026-12-29T21:20:00+05:30",
    "credit": "2026-12-29",
    "registrar": {
     "name": "MUFG Intime India",
@@ -299,8 +299,8 @@
    "max": 265,
    "lot": 56,
    "sizeCr": 429.07,
-   "gmp": 5,
-   "gmpPct": 1.9,
+   "gmp": 2.75,
+   "gmpPct": 1,
    "subs": {
     "total": 3.31,
     "qib": 0.79,
@@ -312,7 +312,7 @@
    "slug": "transline-technologies-ipo",
    "name": "Transline Technologies",
    "sector": "Security and IT systems",
-   "gmpAt": "2026-12-29T17:10:00+05:30",
+   "gmpAt": "2026-12-29T20:55:00+05:30",
    "registrar": {
     "name": "Bigshare Services",
     "url": "https://ipo.bigshareonline.com/ipo_status.html"
@@ -369,10 +369,10 @@
     },
     {
      "d": "2026-12-29",
-     "v": 5
+     "v": 2.75
     }
    ],
-   "subsAt": "2026-12-29T17:40:00+05:30"
+   "subsAt": "2026-12-29T17:56:00+05:30"
   },
   {
    "board": "Mainboard",
@@ -387,7 +387,7 @@
    "gmp": 2,
    "gmpPct": 1.9,
    "subs": {
-    "total": 1.4,
+    "total": 1.41,
     "qib": 0.46,
     "snii": 2.42,
     "bnii": 1.53,
@@ -397,8 +397,8 @@
    "slug": "oswal-cables-ipo",
    "name": "Oswal Cables",
    "sector": "Cables",
-   "gmpAt": "2026-12-29T16:45:00+05:30",
-   "subsAt": "2026-12-29T17:40:00+05:30",
+   "gmpAt": "2026-12-29T21:20:00+05:30",
+   "subsAt": "2026-12-29T17:55:00+05:30",
    "history": [
     {
      "d": "2026-12-28",
@@ -423,18 +423,18 @@
    "gmp": 0,
    "gmpPct": 0,
    "subs": {
-    "total": 5.73,
+    "total": 5.74,
     "qib": 15.81,
-    "snii": 3.09,
+    "snii": 3.11,
     "bnii": 19.22,
-    "nii": 13.84,
+    "nii": 13.85,
     "retail": 2.24
    },
    "slug": "shriram-food-industry-ipo",
    "name": "Shriram Food Industry",
    "sector": "Food",
-   "gmpAt": "2026-12-29T16:45:00+05:30",
-   "subsAt": "2026-12-29T17:40:00+05:30"
+   "gmpAt": "2026-12-29T18:00:00+05:30",
+   "subsAt": "2026-12-29T17:55:00+05:30"
   },
   {
    "board": "Mainboard",
@@ -673,7 +673,7 @@
    "slug": "maharaja-polyfab-ipo",
    "name": "Maharaja Polyfab",
    "sector": null,
-   "gmpAt": "2026-12-29T16:45:00+05:30",
+   "gmpAt": "2026-12-29T21:20:00+05:30",
    "exchange": "BSE SME",
    "subsAt": "2026-12-24T17:55:00+05:30",
    "anchor": false,
@@ -696,17 +696,17 @@
    "gmp": 45,
    "gmpPct": 55.6,
    "subs": {
-    "total": 195.33,
+    "total": 195.63,
     "qib": 0.01,
-    "snii": 225.51,
+    "snii": 225.78,
     "bnii": 372.96,
-    "nii": 323.81,
-    "retail": 250.85
+    "nii": 323.9,
+    "retail": 251.41
    },
    "slug": "conceptia-technologies-ipo",
    "name": "Conceptia Technologies",
    "sector": null,
-   "gmpAt": "2026-12-29T17:10:00+05:30",
+   "gmpAt": "2026-12-29T21:20:00+05:30",
    "exchange": "NSE SME",
    "saleType": "Fresh issue ₹20.01 Cr plus market maker portion",
    "registrar": {
@@ -727,7 +727,7 @@
      "v": 45
     }
    ],
-   "subsAt": "2026-12-29T17:40:00+05:30"
+   "subsAt": "2026-12-29T17:55:00+05:30"
   },
   {
    "slug": "utazzo-services-ipo",
