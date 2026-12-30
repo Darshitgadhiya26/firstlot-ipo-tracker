@@ -1,6 +1,6 @@
 {
  "mode": "saved",
- "at": "2026-12-29T21:20:00+05:30",
+ "at": "2026-12-30T17:14:46+05:30",
  "sources": [
   {
    "name": "Alphave",
@@ -119,7 +119,9 @@
     }
    ],
    "subsAt": "2026-12-24T17:55:00+05:30",
-   "anchor": true
+   "anchor": true,
+   "listingPrice": 155,
+   "listingGain": 9.2
   },
   {
    "board": "Mainboard",
@@ -199,7 +201,9 @@
      "d": "2026-12-29",
      "v": 3
     }
-   ]
+   ],
+   "listingPrice": 140,
+   "listingGain": 2.9
   },
   {
    "board": "Mainboard",
@@ -287,7 +291,9 @@
     }
    ],
    "subsAt": "2026-12-24T17:55:00+05:30",
-   "anchor": true
+   "anchor": true,
+   "listingPrice": 104.9,
+   "listingGain": 7
   },
   {
    "board": "Mainboard",
@@ -302,17 +308,17 @@
    "gmp": 2.75,
    "gmpPct": 1,
    "subs": {
-    "total": 3.31,
-    "qib": 0.79,
-    "snii": 4.57,
-    "bnii": 11.41,
-    "nii": 9.13,
-    "retail": 2.25
+    "total": 12.19,
+    "qib": 1.64,
+    "snii": 24.11,
+    "bnii": 42.58,
+    "nii": 36.42,
+    "retail": 7.84
    },
    "slug": "transline-technologies-ipo",
    "name": "Transline Technologies",
    "sector": "Security and IT systems",
-   "gmpAt": "2026-12-29T20:55:00+05:30",
+   "gmpAt": "2026-12-30T16:45:00+05:30",
    "registrar": {
     "name": "Bigshare Services",
     "url": "https://ipo.bigshareonline.com/ipo_status.html"
@@ -370,9 +376,13 @@
     {
      "d": "2026-12-29",
      "v": 2.75
+    },
+    {
+     "d": "2026-12-30",
+     "v": 2.75
     }
    ],
-   "subsAt": "2026-12-29T17:56:00+05:30"
+   "subsAt": "2026-12-30T17:00:00+05:30"
   },
   {
    "board": "Mainboard",
@@ -384,21 +394,21 @@
    "max": 106,
    "lot": 141,
    "sizeCr": 435,
-   "gmp": 2,
-   "gmpPct": 1.9,
+   "gmp": 1.5,
+   "gmpPct": 1.4,
    "subs": {
-    "total": 1.41,
-    "qib": 0.46,
-    "snii": 2.42,
-    "bnii": 1.53,
-    "nii": 1.83,
-    "retail": 1.76
+    "total": 6.08,
+    "qib": 1.46,
+    "snii": 13.98,
+    "bnii": 14.89,
+    "nii": 14.59,
+    "retail": 5.08
    },
    "slug": "oswal-cables-ipo",
    "name": "Oswal Cables",
    "sector": "Cables",
-   "gmpAt": "2026-12-29T21:20:00+05:30",
-   "subsAt": "2026-12-29T17:55:00+05:30",
+   "gmpAt": "2026-12-30T16:45:00+05:30",
+   "subsAt": "2026-12-30T17:00:00+05:30",
    "history": [
     {
      "d": "2026-12-28",
@@ -407,6 +417,10 @@
     {
      "d": "2026-12-29",
      "v": 2
+    },
+    {
+     "d": "2026-12-30",
+     "v": 1.5
     }
    ]
   },
@@ -423,18 +437,18 @@
    "gmp": 0,
    "gmpPct": 0,
    "subs": {
-    "total": 5.74,
-    "qib": 15.81,
-    "snii": 3.11,
-    "bnii": 19.22,
-    "nii": 13.85,
-    "retail": 2.24
+    "total": 12.52,
+    "qib": 23.03,
+    "snii": 14.1,
+    "bnii": 29.97,
+    "nii": 24.68,
+    "retail": 7.35
    },
    "slug": "shriram-food-industry-ipo",
    "name": "Shriram Food Industry",
    "sector": "Food",
-   "gmpAt": "2026-12-29T18:00:00+05:30",
-   "subsAt": "2026-12-29T17:55:00+05:30"
+   "gmpAt": "2026-12-30T17:10:00+05:30",
+   "subsAt": "2026-12-30T17:00:00+05:30"
   },
   {
    "board": "Mainboard",
@@ -681,7 +695,9 @@
    "registrar": {
     "name": "Purva Sharegistry",
     "url": null
-   }
+   },
+   "listingPrice": 84,
+   "listingGain": 0
   },
   {
    "board": "SME",
@@ -696,17 +712,17 @@
    "gmp": 45,
    "gmpPct": 55.6,
    "subs": {
-    "total": 195.63,
-    "qib": 0.01,
-    "snii": 225.78,
-    "bnii": 372.96,
-    "nii": 323.9,
-    "retail": 251.41
+    "total": 1037.26,
+    "qib": 239.27,
+    "snii": 1085.01,
+    "bnii": 2452.57,
+    "nii": 1996.72,
+    "retail": 1076.5
    },
    "slug": "conceptia-technologies-ipo",
    "name": "Conceptia Technologies",
    "sector": null,
-   "gmpAt": "2026-12-29T21:20:00+05:30",
+   "gmpAt": "2026-12-30T16:45:00+05:30",
    "exchange": "NSE SME",
    "saleType": "Fresh issue ₹20.01 Cr plus market maker portion",
    "registrar": {
@@ -725,9 +741,13 @@
     {
      "d": "2026-12-29",
      "v": 45
+    },
+    {
+     "d": "2026-12-30",
+     "v": 45
     }
    ],
-   "subsAt": "2026-12-29T17:55:00+05:30"
+   "subsAt": "2026-12-30T17:00:00+05:30"
   },
   {
    "slug": "utazzo-services-ipo",
